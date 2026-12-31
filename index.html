@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenJustice AI | المساعدة القانونية</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" id="skip">انتقل إلى المحتوى</a>
+<header>
+  <div class="header-inner"><span class="brand" dir="ltr">OpenJustice <strong>AI</strong></span><button id="language" type="button" lang="en">English</button></div>
+</header>
+<main id="main">
+  <section class="intro">
+    <p class="eyebrow" id="stage">نموذج أولي • لا يتصل بالإنترنت</p>
+    <h1 id="heading">خطوتك الأولى نحو المساعدة القانونية</h1>
+    <p id="intro">اختر نوع المساعدة التي تبحث عنها. سنقترح جهة بشرية مناسبة للاستفسار، دون أن نطلب اسمك أو بيانات قضيتك.</p>
+    <p class="warning" id="notice">هذا النموذج للتوضيح فقط، وليس استشارة قانونية أو دليلًا رسميًا.</p>
+  </section>
+  <section class="panel">
+    <h2 id="formTitle">ما نوع المساعدة التي تحتاجها؟</h2>
+    <form id="navigator">
+      <fieldset><legend id="topicLegend">اختر نوع المسألة</legend>
+        <label class="choice"><input type="radio" name="topic" value="family" checked><span id="family">مسألة تتعلق بالأسرة</span></label>
+        <label class="choice"><input type="radio" name="topic" value="other"><span id="other">مسألة أخرى</span></label>
+        <label class="choice"><input type="radio" name="topic" value="uncertain"><span id="uncertain">لست متأكدًا</span></label>
+      </fieldset>
+      <label class="urgent"><input id="urgent" type="checkbox"><span id="urgentText">أواجه خطرًا مباشرًا أو ظرفًا قانونيًا عاجلًا</span></label>
+      <div class="actions"><button class="primary" id="submit" type="submit">عرض التوجيه</button><button id="reset" type="reset">البدء من جديد</button></div>
+    </form>
+    <p id="error" role="alert" hidden></p>
+  </section>
+  <section id="result" class="panel result" aria-live="polite" hidden tabindex="-1">
+    <p class="eyebrow" id="resultLabel">توجيه أولي</p>
+    <h2 id="resultTitle"></h2><p id="summary"></p><ol id="steps"></ol>
+    <a id="source" rel="noreferrer noopener" target="_blank" hidden></a>
+    <p class="warning" id="resultNotice"></p>
+  </section>
+  <footer id="foot">مشروع برمجي تجريبي مستقل؛ غير تابع رسميًا لأي جهة حكومية أو دولية. لا تُحفظ اختياراتك بواسطة التطبيق.</footer>
+</main>
+</body>
+</html>
